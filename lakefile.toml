@@ -1,0 +1,7 @@
+name = "lean-large-match"
+version = "0.1.0"
+defaultTargets = ["lean-large-match"]
+
+[[lean_exe]]
+name = "lean-large-match"
+root = "Main"
